@@ -55,6 +55,7 @@ I'm a software engineering student in the Bay Area with a background in car deal
 |---|---|---|
 | [dealer-lead-parser](https://github.com/Rossmansour/dealer-lead-parser) | Turns ADF/XML dealership leads (and lead emails) into clean JSON or CSV, flagging bad data and duplicate shoppers | Python · pytest · GitHub Actions |
 | [vin-decoder-api](https://github.com/Rossmansour/vin-decoder-api) | REST API that validates VINs offline and decodes them with NHTSA's database, with caching, batching, and rate limiting | JavaScript · Node.js · Express |
+| [movie-recommender](https://github.com/Rossmansour/movie-recommender) · [live](https://uzvxfetovd.execute-api.us-east-2.amazonaws.com/) | Movie recommendations from a matrix factorization model written from scratch in NumPy, served serverless on AWS | Python · NumPy · AWS Lambda · SAM |
 | [Portfolio site](https://rossmansour.github.io) | My portfolio: responsive, light and dark themes, no frameworks | HTML · CSS |
 
 ---
