@@ -1,6 +1,6 @@
 # Hi, I'm Firas (Ross) Mansour
 
-I'm a dealership operator who builds software. I've spent 6 years in car retail, I'm currently a General Sales Manager, and I've been a General Manager. I build tools for the problems I see on the sales floor and in the service drive every day.
+I'm a Software Engineering student based in the Bay Area (Morgan Hill, CA), building full-stack and backend software with JavaScript, Node.js, Express, PostgreSQL, and Python. My main project is DealerDomus, an 8-module full-stack CRM/DMS with a REST API and a PostgreSQL database, deployed on Render.
 
 ## Featured project: DealerDomus
 
