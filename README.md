@@ -2,7 +2,7 @@
 
 ## 👨🏻‍💻 &nbsp;About Me
 
-I'm a software engineering student in the Bay Area. I mostly work with Python, JavaScript, Node.js, HTML, and REST APIs, and I'm still learning and building more.
+I'm a software engineering student in the Bay Area with a background in car dealerships. I mostly work with Python, JavaScript, Node.js, HTML, and REST APIs, and I'm still learning and building more.
 
 ---
 
@@ -42,17 +42,27 @@ I'm a software engineering student in the Bay Area. I mostly work with Python, J
 
 ## 🚗 Featured Project
 
-**DealerDomus**  
-An 8-module dealership CRM/DMS I built.  
-Built with Node.js, Express, PostgreSQL, and a REST API.  
-📌 [Walkthrough video and screenshots](https://github.com/Rossmansour/DealerDomus-Showcase) · [Live site](https://dealership-crm-swr2.onrender.com/site/)  
+**DealerDomus**: an 8-module dealership management system (CRM, deal desk, inventory, recon, service, parts, accounting, reporting). About 68K lines of code and 370+ automated tests.
 > **Node.js · Express · PostgreSQL · REST API**
+
+💻 [Source code](https://github.com/Rossmansour/Dealership-CRM) · 🎥 [Walkthrough video and screenshots](https://github.com/Rossmansour/DealerDomus-Showcase) · 🌐 [Live site](https://dealership-crm-swr2.onrender.com/site/)
+
+---
+
+## 🧰 More Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [dealer-lead-parser](https://github.com/Rossmansour/dealer-lead-parser) | Turns ADF/XML dealership leads (and lead emails) into clean JSON or CSV, flagging bad data and duplicate shoppers | Python · pytest · GitHub Actions |
+| [vin-decoder-api](https://github.com/Rossmansour/vin-decoder-api) | REST API that validates VINs offline and decodes them with NHTSA's database, with caching, batching, and rate limiting | JavaScript · Node.js · Express |
+| [Portfolio site](https://rossmansour.github.io) | My portfolio: responsive, light and dark themes, no frameworks | HTML · CSS |
 
 ---
 
 ## 🤝 Get in Touch
 
 <p align="center">
+<a href="https://rossmansour.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-rossmansour.github.io-blue?style=flat-square&logo=githubpages"></a>
 <a href="https://linkedin.com/in/mansour-firas"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Firas%20(Ross)%20Mansour-blue?style=flat-square&logo=linkedin"></a>
 <a href="mailto:Firas12ali69@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Firas12ali69@gmail.com-blue?style=flat-square&logo=gmail"></a>
 </p>
