@@ -1,19 +1,11 @@
 # Hi, I'm Firas (Ross) Mansour
 
-I'm a Software Engineering student based in the Bay Area (Morgan Hill, CA), building full-stack and backend software with JavaScript, Node.js, Express, PostgreSQL, and Python. My main project is DealerDomus, an 8-module full-stack CRM/DMS with a REST API and a PostgreSQL database, deployed on Render.
+I'm a software engineering student in the Bay Area. I mostly work with Python, JavaScript, Node.js, HTML, and REST APIs, and I'm still learning and building more.
 
-## Featured project: DealerDomus
+My biggest project is DealerDomus, a CRM and dealership management system I built. It has 8 modules.
 
-DealerDomus is a dealership management system made of eight connected modules that share one login and one set of data: CRM, deal desk, inventory and market pricing, recon, service, parts, accounting, and reporting.
-
-- **Walkthrough, screenshots, and details:** [DealerDomus-Showcase](https://github.com/Rossmansour/DealerDomus-Showcase)
-- **Live site:** [dealership-crm-swr2.onrender.com/site](https://dealership-crm-swr2.onrender.com/site/)
-
-The source code is private. I'm happy to walk through it in an interview.
-
-## Tech stack
-
-JavaScript, Node.js, Express, PostgreSQL, REST APIs, Python, and AI-assisted development with Cursor and Claude.
+- [DealerDomus showcase](https://github.com/Rossmansour/DealerDomus-Showcase) (video and screenshots)
+- [DealerDomus live site](https://dealership-crm-swr2.onrender.com/site/)
 
 ## Education
 
